@@ -9,7 +9,7 @@ from psycopg import sql
 engine = create_engine(
     os.getenv(
         "DATABASE_URL",
-        "postgresql+psycopg://postgres:shobanabr@localhost:5432/expense_tracker",
+        "postgresql+psycopg://postgres:@localhost:5432/expense_tracker",
     )
 )
 
